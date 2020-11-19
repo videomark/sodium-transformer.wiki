@@ -6,7 +6,7 @@ Web VideoMark プロジェクトでは、Web VideoMark クライアント (拡�
 
 ### Salt DB 検索用クエリ例
 
-- ボット計測などの除外
+- [ボット計測などの除外](Salt:-exclude-bot)
 - IPv4/v6 の分離
 - and
 - more
