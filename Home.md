@@ -14,7 +14,7 @@ Web VideoMark の計測スクリプト (sodium.js) で記録している内容�
 
 - [ボット計測などの除外](Salt-exclude-bot)
 - [IPv4/v6 の分離](Salt-IPv4-v6)
-- and
+- [ISP 分類](Salt-Client-ISP)
 - more
 - ...
 
