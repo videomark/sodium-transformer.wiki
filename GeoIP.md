@@ -1,0 +1,70 @@
+## GeoIP に関するメモ
+
+Web VideoMark では計測ユーザのプライバシー保護のため、計測者の IP アドレスはデータ受信時点で末尾削除を行っており、更にその末尾削除済み IP アドレスから GeoIP によって推定した国、地域 (都道府県レベルの粒度)、ISP だけを記録し、IP アドレスは完全削除したものをオープンデータとして公開しています。本ページはその GeoIP に関するメモです。
+
+### 利用 GeoIP
+
+2020/11 現在、MaxMind の GeoIP を用いて国、地域、ISP の推定を行っています。あくまで推定であり、地域 (都道府県) に関しては外れることも多いです。GAE 実装に切り替わる際には国・地域の GeoIP は GAE が提供するものに切り替えることを検討しています。ISP 推定については GAE の GeoIP で対応していないため、継続して MaxMind GeoIP を利用予定です。
+
+MaxMind GeoIP DB 更新履歴:
+- 2019/02 Web VideoMark リリース
+- 2020/11/12 更新
+
+### ISP について
+
+2020 年 1-10 月の計測で見られた ISP 名称リストとそのメモです:
+
+| ISP 名称 (network.isp)                           | 計測数 | 補足 |
+| ------------------------------------------------ | ------------ | ---- |
+| Kddi Corporation                                 | 28924        |      |
+| Open Computer Network                            | 18012        | 所謂 OCN、WebDINO Japan オフィス回線 |
+| Softbank BB                                      | 14505        |      |
+| Internet Multifeed Co.                           | 11565        |      |
+| Sony Network Communications                      | 11061        | 2020/11/12 移行のデータでは `So-net` に変更 |
+| K-Opticom Corporation                            | 8832         | 2019年からオプテージ (eo光) |
+| Internet Initiative Japan                        | 6382         | IIJ |
+| ARTERIA Networks Corporation                     | 5382         |      |
+| VECTANT                                          | 4207         | ARTERIAのVECTANTブランド回線 |
+| Research Organization of Information and Systems | 4079         | 情報・システム研究機構。NII他がまとめられていそう |
+| NTT PC Communications,Inc.                       | 2858         | InfoSphere (法人向け)っぽい。`NTT PC Communications` もあるので注意 |
+| Biglobe                                          | 2701         | `Nec Biglobe`が別途あることに注意 |
+| The University of Electro-Communications         | 2466         | 電気通信大学 |
+| iruma cable TV                                   | 2155         |      |
+| Osaka University                                 | 1994         | 大阪大学 |
+| QSC AG                                           | 1860         |      |
+| @Home Network Japan                              | 1258         | J:COM |
+| its communications                               | 1234         |      |
+| NTT                                              | 1138         | ぷらら？ |
+| Total Server Solutions, LLC                      | 1046         |      |
+| NTT PC Communications                            | 973          | InfoSphere (法人向け)っぽい。`NTT PC Communications,Inc.`もあるので注意 |
+| TOKAI                                            | 834          |      |
+| unknown                                          | 786          |      |
+| NTT America                                      | 678          |      |
+| Microsoft Corporation                            | 555          |      |
+| JPNE                                             | 418          |      |
+| Iruma CATV co.                                   | 380          |      |
+| au one net                                       | 378          |      |
+| FPT Telecom Company                              | 374          |      |
+| Keio University                                  | 355          | 慶應義塾大学 |
+| So-net                                           | 338          |      |
+| Rakuten Mobile Network                           | 335          |      |
+| EMA Inc                                          | 247          |      |
+| Fujitsu Limited                                  | 232          | NIFTY はこれ？ |
+| WIDE Project                                     | 188          | 学術ネットワーク |
+| Fine Tech, s.r.o.                                | 184          |      |
+| Hokuden Information System Service Co.,Ltd       | 173          |      |
+| NTT Docomo,INC.                                  | 171          |      |
+| Nec Biglobe                                      | 168          |      |
+| Google Cloud                                     | 159          |      |
+| Asahi Net                                        | 111          |      |
+| Halliburton Company                              | 93           |      |
+| J-Stream                                         | 77           |      |
+| OCN Provided By NTT-Communications which is ISP  | 74           | `Open Computer Network` と別になっている謎のISP名称 |
+| Vivo                                             | 54           |      |
+| Viettel Group                                    | 51           |      |
+| Google                                           | 45           |      |
+| Jupiter Telecommunications Co.                   | 41           |      |
+| Ntt Data Corporation                             | 38           |      |
+| Ntt West Chugoku Corporation                     | 33           |      |
+
+
