@@ -45,7 +45,7 @@ MaxMind GeoIP DB 更新履歴:
 | Iruma CATV co.                                   | 380          |      |
 | au one net                                       | 378          |      |
 | FPT Telecom Company                              | 374          |      |
-| Keio University                                  | 355          | 慶應義塾大学 |
+| Keio University                                  | 355          | 慶應義塾大学。但し慶応でも `WIDE Project` になるケースがあるハズだが違いは未確認 |
 | So-net                                           | 338          |      |
 | Rakuten Mobile Network                           | 335          |      |
 | EMA Inc                                          | 247          |      |
