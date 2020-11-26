@@ -12,7 +12,7 @@ MaxMind GeoIP DB 更新履歴:
 
 ### ISP について
 
-2020 年 1-10 月の計測で見られた ISP 名称リストとそのメモです:
+2020 年 1-10 月の計測で見られた ISP 名称リストとそのメモです。
 
 | ISP 名称 (network.isp)                           | 計測数 | 補足 |
 | ------------------------------------------------ | ------------ | ---- |
@@ -67,4 +67,8 @@ MaxMind GeoIP DB 更新履歴:
 | Ntt Data Corporation                             | 38           |      |
 | Ntt West Chugoku Corporation                     | 33           |      |
 
+ISP 加入件数調査結果などと合わせて見ると Web VideoMark ユーザの分布は、企業ユーザであったり特定できなかったケースも多いとはいえ、かなり違う感じです。
+
+参考: [ブロードバンド回線事業者の加入件数調査（2020年3月末時点](https://www.m2ri.jp/release/detail.html?id=424)
+![](https://www.m2ri.jp/upload/news/424/51118215541d6a94d28cf0dc73468a83.png)
 
