@@ -6,7 +6,7 @@ Web VideoMark プロジェクトでは、Web VideoMark クライアント (拡�
 
 ### 記録データの内容
 
-Web VideoMark では計測スクリプト [sodium.js]((https://github.com/videomark/videomark/tree/master/packages/sodium) で計測を行い、サーバ側では [sodium-transformer](https://github.com/videomark/sodium-transformer) を使って Salt DB コレクションに整理しています。計測内容や Salt DB の各フィールドとの対応関係はそれぞれの README を参照してください。また、IP アドレスから国や ISP などを推定する GeoIP についてはこの Wiki にメモを書いています。
+Web VideoMark では計測スクリプト [sodium.js](https://github.com/videomark/videomark/tree/master/packages/sodium) で計測を行い、サーバ側では [sodium-transformer](https://github.com/videomark/sodium-transformer) を使って Salt DB コレクションに整理しています。計測内容や Salt DB の各フィールドとの対応関係はそれぞれの README を参照してください。また、IP アドレスから国や ISP などを推定する GeoIP についてはこの Wiki にメモを書いています。
 
 - [sodium.js の README](https://github.com/videomark/videomark/tree/master/packages/sodium)
 - [sodium-transformer の README](https://github.com/videomark/sodium-transformer) 
