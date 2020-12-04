@@ -16,11 +16,11 @@ MaxMind GeoIP DB 更新履歴:
 
 | ISP 名称 (network.isp)                           | 計測数 | 補足 |
 | ------------------------------------------------ | ------------ | ---- |
-| Kddi Corporation                                 | 28924        |      |
+| Kddi Corporation                                 | 28924        | 2020/11/12 以降のデータでは恐らく `NTT` に     |
 | Open Computer Network                            | 18012        | 所謂 OCN、WebDINO Japan オフィス回線 |
 | Softbank BB                                      | 14505        |      |
 | Internet Multifeed Co.                           | 11565        |      |
-| Sony Network Communications                      | 11061        | 2020/11/12 移行のデータでは `So-net` に変更 |
+| Sony Network Communications                      | 11061        | 2020/11/12 以降のデータでは `So-net` に変更 |
 | K-Opticom Corporation                            | 8832         | 2019年からオプテージ (eo光) |
 | Internet Initiative Japan                        | 6382         | IIJ |
 | ARTERIA Networks Corporation                     | 5382         |      |
@@ -72,3 +72,13 @@ ISP 加入件数調査結果などと合わせて見ると Web VideoMark ユー�
 参考: [ブロードバンド回線事業者の加入件数調査（2020年3月末時点](https://www.m2ri.jp/release/detail.html?id=424)
 ![](https://www.m2ri.jp/upload/news/424/51118215541d6a94d28cf0dc73468a83.png)
 
+### MaxMind ISP 名変更履歴
+
+名前の変更が判明しているものについてメモします:
+
+- 2020/11/12
+  - `Sony Network Communications` ⇒ `So-net`
+  - `Open Computer Network` ⇒ `NTT`
+    - 以前から `NTT` だったものも僅かにあったので統合されてしまったようだが誤差程度
+  - `NTT PC Communications,Inc.` ⇒ `NTT PC Communications`
+    - `NTTPC Communications,Inc.` も僅かに観測されているが違いは謎。多分単なる DB 上の Typo
