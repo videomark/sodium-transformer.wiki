@@ -4,7 +4,7 @@ Web VideoMark では計測ユーザのプライバシー保護のため、計測
 
 ### 利用 GeoIP
 
-2020/11 現在、MaxMind の GeoIP を用いて国、地域、ISP の推定を行っています。あくまで推定であり、地域 (都道府県) に関しては外れることも多いです。GAE 実装に切り替わる際には国・地域の GeoIP は GAE が提供するものに切り替えることを検討しています。ISP 推定については GAE の GeoIP で対応していないため、継続して MaxMind GeoIP を利用予定です。
+2020/11 現在、[MaxMind の GeoIP](https://dev.maxmind.com/geoip/) を用いて国、地域、ISP の推定を行っています。あくまで推定であり、地域 (都道府県) に関しては外れることも多いです。GAE 実装に切り替わる際には国・地域の GeoIP は GAE が提供するものに切り替えることを検討しています。ISP 推定については GAE の GeoIP で対応していないため、継続して MaxMind GeoIP を利用予定です。
 
 MaxMind GeoIP DB 更新履歴:
 - 2019/02 Web VideoMark リリース
