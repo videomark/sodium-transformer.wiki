@@ -16,8 +16,8 @@ MaxMind GeoIP DB 更新履歴:
 
 | ISP 名称 (network.isp)                           | 計測数 | 補足 |
 | ------------------------------------------------ | ------------ | ---- |
-| Kddi Corporation                                 | 28924        | 2020/11/12 以降のデータでは恐らく `NTT` に     |
-| Open Computer Network                            | 18012        | 所謂 OCN、WebDINO Japan オフィス回線 |
+| Kddi Corporation                                 | 28924        |      |
+| Open Computer Network                            | 18012        | 所謂 OCN、WebDINO Japan オフィス回線、2020/11/12 以降のデータでは恐らく `NTT` に |
 | Softbank BB                                      | 14505        |      |
 | Internet Multifeed Co.                           | 11565        |      |
 | Sony Network Communications                      | 11061        | 2020/11/12 以降のデータでは `So-net` に変更 |
