@@ -85,6 +85,6 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
     - 以前から `NTT` だったものも僅かにあったので統合されてしまったようだが誤差程度
   - `NTT PC Communications,Inc.` ⇒ `NTT PC Communications`
     - `NTTPC Communications,Inc.` も僅かに観測されているが違いは謎。多分単なる DB 上の Typo
-- 2028/08/03
+- 2021/08/03
   - 最新の MaxMind DB に更新
   - ISP 名称変更は未確認
