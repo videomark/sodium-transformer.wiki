@@ -72,13 +72,19 @@ ISP 加入件数調査結果などと合わせて見ると Web VideoMark ユー�
 参考: [ブロードバンド回線事業者の加入件数調査（2020年3月末時点](https://www.m2ri.jp/release/detail.html?id=424)
 ![](https://www.m2ri.jp/upload/news/424/51118215541d6a94d28cf0dc73468a83.png)
 
-### MaxMind ISP 名変更履歴
+### MaxMind DB 更新履歴 / ISP 名変更履歴
 
-名前の変更が判明しているものについてメモします:
+Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の変化についてのメモです。
 
+- 2019/02/05
+  - Web VideoMark プロジェクト公開時点の MaxMind DB を利用開始
 - 2020/11/12
+  - 最新の MaxMind DB に更新
   - `Sony Network Communications` ⇒ `So-net`
   - `Open Computer Network` ⇒ `NTT`
     - 以前から `NTT` だったものも僅かにあったので統合されてしまったようだが誤差程度
   - `NTT PC Communications,Inc.` ⇒ `NTT PC Communications`
     - `NTTPC Communications,Inc.` も僅かに観測されているが違いは謎。多分単なる DB 上の Typo
+- 2028/08/03
+  - 最新の MaxMind DB に更新
+  - ISP 名称変更は未確認
