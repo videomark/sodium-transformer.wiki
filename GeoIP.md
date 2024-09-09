@@ -169,3 +169,6 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
 - 2024/07/09 14:28 JST
   - 最新の MaxMind DB に更新
   - ISP 名称変更は未確認
+- 2024/09/09 14:22 JST
+  - 最新の MaxMind DB に更新
+  - ISP 名称変更は未確認
