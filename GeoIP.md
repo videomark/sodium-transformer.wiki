@@ -172,3 +172,13 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
 - 2024/09/09 14:22 JST
   - 最新の MaxMind DB に更新
   - ISP 名称変更は未確認
+- 2024/11/05 14:00 JST
+  - 最新の MaxMind DB に更新
+  - ISP 名称変更は未確認
+- 2024/12/05 13:50 JST
+  - 最新の MaxMind DB に更新
+  - ISP 名称変更は未確認
+- 2025/01/06 12:30 JST
+  - 最新の MaxMind DBに更新
+  - ISP名称変更は未確認
+  `So-net` と　`Sony Network Communications` とは別々に計測値があったので`Sony Network Communications` を追加した
