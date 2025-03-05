@@ -189,3 +189,4 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   - 最新の MaxMind DBに更新
   - `SoftBank BB` がISPリストにないため、`SoftBank Corp.` という表示になっているようです。
   - `Kddi Corporation` がISPリストにないため、 `au one net` という表示になっているようです。
+　- `Japan Communication`が上位ISPリスト（last90days）の6番目に上がってきています。
