@@ -16,7 +16,7 @@ MaxMind GeoIP DB 更新履歴:
 
 | ISP 名称 (network.isp)                           | 計測数 | 補足 |
 | ------------------------------------------------ | ------------ | ---- |
-| Kddi Corporation                                 | 28924        |      |
+| Kddi Corporation                                 | 28924        | `au one net` に変更    |
 | Open Computer Network                            | 18012        | 所謂 OCN、WebDINO Japan オフィス回線、2020/11/12 以降のデータでは恐らく `NTT` に |
 | Softbank BB                                      | 14505        | `SoftBank Corp.`に変更    |
 | Internet Multifeed Co.                           | 11565        |      |
@@ -187,4 +187,5 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   - ISP名称変更は未確認
 - 2025/03/05 11:20 JST
   - 最新の MaxMind DBに更新
-  - `SoftBank BB` は　　`SoftBank Corp.` という表示になっているようです。
+  - `SoftBank BB` がISPリストにないため、`SoftBank Corp.` という表示になっているようです。
+  - `Kddi Corporation` がISPリストにないため、 `au one net` という表示になっているようです。
