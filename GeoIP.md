@@ -192,8 +192,8 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   - `Japan Communication`が上位ISPリスト（last90days）の6番目に上がってきています。
 - 2025/04/04 11:20 JST
   - 最新の MaxMind DBに更新
-  - SYNAPSE Co. が上位ISPリスト（last90days）の4番目に上がってきています。
-  - Japan Communication が上位ISPリスト（last90days）の5番目に上がってきています。
-  - OPTAGE Inc. が上位ISPリスト（last90days）の13番目に上がってきています。
-  - its communications が上位ISPリスト（last90days）に出てこなくなりました。
-  - Total Server Solutions, LLC が上位ISPリスト（last90days）に出てこなくなりました。
+  - `SYNAPSE Co.` が上位ISPリスト（last90days）の4番目に上がってきています。
+  - `Japan Communication` が上位ISPリスト（last90days）の5番目に上がってきています。
+  - `OPTAGE Inc.` が上位ISPリスト（last90days）の13番目に上がってきています。
+  - `its communications` が上位ISPリスト（last90days）に出てこなくなりました。
+  - `Total Server Solutions, LLC` が上位ISPリスト（last90days）に出てこなくなりました。
