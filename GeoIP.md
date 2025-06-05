@@ -199,3 +199,5 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   - `Total Server Solutions, LLC` が上位ISPリスト（last90days）に出てこなくなりました。
 - 2025/05/07 11:25 JST
   - 最新の MaxMind DBに更新
+- 2025/06/05 11:34 JST
+  - 最新の MaxMind DBに更新
