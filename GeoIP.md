@@ -204,3 +204,6 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
 - 2025/07/07 11:54 JST
   - 最新の MaxMind DBに更新
   - NTT PC Communications が上位ISPリスト（last90dys) に出てこなくなりました。
+- 2025/08/05 13:53 JST
+  - 最新の MaxMind DBに更新
+  - TOKAI が上位ISPリスト（last90days)に出てこなくなりました。
