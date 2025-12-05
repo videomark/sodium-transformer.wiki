@@ -212,6 +212,10 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
 - 2025/10/05 11:53 JST
   - 最新の MaxMind DBに更新
   - TOKAI が上位ISPリスト(last90days)に再度出てきました。（17件)
-- 2024/11/05 10:33 JST
+- 2025/11/05 10:33 JST
   - 最新の MaxMind BBに更新
 　- NTT PC Communications が上位ISPリスト(last 365days)で14件（前月17件)に減ってきました。
+- 2025/12/05 10:15 JST
+  - 最新の MaxMind BBに更新
+　- NTT PC Communications が上位ISPリスト(last 365days)で10件（前月14件)に減ってきました。
+　- TOKAI が上位ISPリスト(last90days)で増えてきました。（39件)
