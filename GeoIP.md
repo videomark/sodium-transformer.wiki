@@ -26,7 +26,7 @@ MaxMind GeoIP DB 更新履歴:
 | ARTERIA Networks Corporation                     | 5382         |      |
 | VECTANT                                          | 4207         | ARTERIAのVECTANTブランド回線 |
 | Research Organization of Information and Systems | 4079         | 情報・システム研究機構。NII他がまとめられていそう |
-| NTT PC Communications,Inc.                       | 2858         | InfoSphere (法人向け)っぽい。`NTT PC Communications` もあるので注意 |
+| NTT DOCOMO BUSINESS　　　　　                      | 2858         | NTT PC Communications から変更？ |
 | Biglobe                                          | 2701         | `Nec Biglobe`が別途あることに注意 |
 | The University of Electro-Communications         | 2466         | 電気通信大学 |
 | iruma cable TV                                   | 2155         |      |
@@ -36,7 +36,7 @@ MaxMind GeoIP DB 更新履歴:
 | its communications                               | 1234         |      |
 | NTT                                              | 1138         | ぷらら？ |
 | Total Server Solutions, LLC                      | 1046         |      |
-| NTT PC Communications                            | 973          | InfoSphere (法人向け)っぽい。`NTT PC Communications,Inc.`もあるので注意 |
+| NTT Communications Corporation                   | 973          | InfoSphere (法人向け)っぽい。`NTT PC Communications Inc.`  から変更？ |
 | TOKAI                                            | 834          |      |
 | unknown                                          | 786          |      |
 | NTT America                                      | 678          |      |
@@ -219,3 +219,7 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   - 最新の MaxMind BBに更新
 　- NTT PC Communications が上位ISPリスト(last 365days)で10件（前月14件)に減ってきました。
 　- TOKAI が上位ISPリスト(last90days)で増えてきました。（39件)
+- 2026/01/05 11:30 JST
+　- NTT PC Communications が上位ISPリスト(last 365days)で0件（前月10件)に減ってきました。(NTT DOCOMO BUSINESS に変更と思われる）
+
+  
