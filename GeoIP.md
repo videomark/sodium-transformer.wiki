@@ -213,13 +213,16 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   - 最新の MaxMind DBに更新
   - `TOKAI` が上位ISPリスト(last90days)に再度出てきました。（17件)
 - 2025/11/05 10:33 JST
-  - 最新の MaxMind BBに更新
+  - 最新の MaxMind DBに更新
 　- `NTT PC Communications` が上位ISPリスト(last 365days)で14件（前月17件)に減ってきました。
 - 2025/12/05 10:15 JST
-  - 最新の MaxMind BBに更新
+  - 最新の MaxMind DBに更新
   - `NTT PC Communications` が上位ISPリスト(last 365days)で10件（前月14件)に減ってきました。
   - `TOKAI` が上位ISPリスト(last90days)で増えてきました。（39件)
 - 2026/01/05 11:30 JST
+  - 最新の MaxMind DBに更新
   - `NTT PC Communications` が上位ISPリスト(last 365days)で0件（前月10件)に減ってきました。(`NTT DOCOMO BUSINESS` に変更と思われる）
-
-  
+- 2026/02/06 12:15 JST
+  - 最新の MaxMind DBに更新
+  - last 90 days では、1位にau one net (10,145件), 2位にNTT DOCOMO BUSINESS (6,445件）3位にAsahi Net (5,849件）となった
+　- last 365 days では、1位、au one net(26,693件）, 2位SoftBank Corp.(18,480件), 3位K-Optiocom Corporation (11,692件）　NTT DOCOMO BUSINESS は5位（6,527件）
