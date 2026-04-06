@@ -230,4 +230,8 @@ Web VideoMark で利用している GeoIP DB の更新履歴と各更新時の�
   -  最新の MaxMind DBに更新
   -   last 90 days では、1位にau one net (11,884件。件数増加), Asahi Net (6,100件↑）3位にNTT DOCOMO BUSINESS (5,520件↓）となった
   -   last 365 days では、1位、au one net(28565件。件数増加）, 2位SoftBank Corp.(17,614件), 3位K-Optiocom Corporation (12,905件）　NTT DOCOMO BUSINESS は5-> 4位（8,072件）
+- 2026/04/06 16:00 JST
+  -  最新の MaxMind DBに更新
+  -   last 90 days では、1位にau one net (13,960件), 2 位にAsahi Net (5,574件）となった 前回2位にNTT DOCOMO BUSINESS は5位(6,445件-> 3,142件）
+  -   last 365 days では、1位、au one net(31,384件）, 2位SoftBank Corp.(17,087件), 3位K-Optiocom Corporation (13,468件）　NTT DOCOMO BUSINESS は5位で変わらず（6,527件 -> 8,072件）
 
